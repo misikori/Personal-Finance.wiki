@@ -15,7 +15,7 @@
 
 3. **Work Progression**
    - Move your work through the workflow columns:  
-     **Ready → In Progress → In Review → Done**
+     **Backlog → Ready → In Progress → In Review → Done**
    - Always link your work to the corresponding issue.
 
 4. **Pull Request (PR)**

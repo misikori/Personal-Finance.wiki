@@ -1,5 +1,5 @@
 # Sprint 4
-📅 September 18 – September 30
+📅 September 18 – October 1
 
 ## Goals
 - 

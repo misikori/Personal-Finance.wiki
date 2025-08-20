@@ -1,7 +1,7 @@
 # Sprint 1 – Setup & Planning
 📅 August 12 – August 20
 
-## Goals
+## 🎯 Goals
 - Establish initial team agreement and responsibilities for each service.
 - Decide high-level functionality for each service.
 - Set up project structure and repository.
@@ -44,9 +44,11 @@
 ## ✅ Done
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
--
--
--
+- Created Wiki pages for sprints to document activities and results
+- Added an outline of the project workflow as a Wiki page
+- Implemented a Project Tab for Agile Sprints with sprint and service fields, enabling clear planning and tracking, along with corresponding views
+- Created the solution structure for the projects
+- Developed the Currency.Common Class Library for shared entities and services
 
 ### [Milos Obrenovic](https://github.com/misikori)
 

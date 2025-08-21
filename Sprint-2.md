@@ -2,7 +2,7 @@
 📅 August 21 – September 3
 
 ## Goals
-- 
+-
 - 
 -
 
@@ -11,9 +11,8 @@
 ## 📝 Planned
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
-- 
--
--
+- Implement **Currency.API** to fetch and store currency rates.
+- Complete **Currency.GRPC** server implementation.
 
 ### [Milos Obrenovic](https://github.com/misikori)
 

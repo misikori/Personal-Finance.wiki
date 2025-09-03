@@ -2,9 +2,7 @@
 📅 August 21 – September 3
 
 ## Goals
--
-- 
--
+- Have an implemented **Currency Service** that can be used by other services to test and validate their functionalities once developed 
 
 ---
 
@@ -37,9 +35,10 @@
 ## ✅ Done
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
--
--
--
+- Implemented `Currency.API` **REST API** with endpoints for retrieval, conversion, and updates; rates fetched on startup from external API and stored in Redis.
+- Implemented `Currency.GRPC` **gRPC service** with contracts and server logic to read from Redis and provide internal conversion/currency data.
+- Fixed `Currency.Common` by changing classes from internal to public for cross-project usage.
+- Optimized Redis storage by moving from per-user rates to a single global rates list, improving consistency and scalability.
 
 ### [Milos Obrenovic](https://github.com/misikori)
 

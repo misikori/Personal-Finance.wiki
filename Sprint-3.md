@@ -40,9 +40,10 @@
 ## ✅ Done
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
--
--
--
+- Added Dockerfiles for my service components.
+- Collaborated with a colleague to create a shared `docker-compose.yml`, enabling centralized startup of all services.
+- Discussed ideas for further development with team members.
+- Conducted code reviews for several pull requests.
 
 ### [Milos Obrenovic](https://github.com/misikori)
 

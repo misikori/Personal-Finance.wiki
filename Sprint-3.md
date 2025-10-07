@@ -25,9 +25,9 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
--
--
--
+- Collaborate with Milos on Identity Service architecture and implementation approach
+- Integrate SwaggerUI for Identity Service to improve API testing capabilities
+- Implement database migrations for Identity Service data models
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
@@ -53,9 +53,9 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
--
--
--
+- Coordinated with Milos on Identity Service development and established task division
+- Successfully integrated SwaggerUI into Identity Service for enhanced API documentation and testing
+- Implemented and configured database migrations for Identity Service schema management
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 

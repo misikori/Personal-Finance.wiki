@@ -29,9 +29,10 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
--
--
--
+- Finalize development environment setup and validate tool compatibility
+- Collaborate on establishing team communication protocols
+- Review and provide input on overall system architecture decisions  
+- Participate in initial sprint planning and task estimation sessions
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
@@ -58,9 +59,10 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
--
--
--
+- Set up and configured local development environment for the project
+- Coordinated with team on coding practices and established shared conventions
+- Aligned on Git workflow and branching strategy with team members
+- Reviewed project requirements and clarified technical approach
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 

@@ -20,9 +20,9 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
--
--
--
+- Coordinate with team on Currency Service integration requirements
+- Review Currency Service implementation for architecture compliance
+- Validate service contracts and API specifications
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
@@ -48,9 +48,9 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
--
--
--
+- Synchronized with team on Currency Service architecture and project integration
+- Conducted detailed code review of Stefan's Currency Service PR and identified several issues
+- Validated service implementation against agreed specifications and standards
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 

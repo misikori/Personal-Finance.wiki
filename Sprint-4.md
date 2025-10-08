@@ -11,9 +11,10 @@
 ## 📝 Planned
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
-- 
--
--
+- Start implementing the **Budget Service** based on the agreed design and communication flow.  
+- Begin development of the **Report Service** structure and define its main endpoints.   
+- Perform additional **code reviews** and integration testing across modules.
+- Discuss  **asynchronous communication** between services.
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
@@ -39,9 +40,10 @@
 ## ✅ Done
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
--
--
--
+- Performed **code reviews** for teammates to ensure code quality and consistency.  
+- Collaborated with the team on defining the **structure of asynchronous communication** between services.  
+- Discussed with the team the design and **implementation approach for the Budget Service**.  
+- Participated in **planning discussions** for the upcoming **Report Service**.  
 
 ### [Milos Obrenovic](https://github.com/misikori)
 

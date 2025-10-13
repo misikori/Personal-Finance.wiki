@@ -31,9 +31,9 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Create Portfolio, Wallets, and Transactions pages with mock APIs.
+- Design responsive charts and summary components.
+- Add reusable React Query hooks (usePortfolio, useMarket, etc.)
 
 ---
 
@@ -61,6 +61,6 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Created Portfolio, Wallets, and Transactions pages with mock APIs.
+- Added reusable React Query hooks (usePortfolio, useMarket, etc.).
+- Designed responsive charts and summary components.

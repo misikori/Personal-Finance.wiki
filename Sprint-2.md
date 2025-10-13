@@ -14,9 +14,8 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Create repositories and implement CI/CD pipeline
+- Containerize all services with Docker and Compose for local orchestration
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
@@ -42,9 +41,9 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Configured GitHub Actions for automated build, test, and format checks
+- Added Dockerfiles for all microservices and created Docker Compose setup
+- Introduced pre-commit hooks for .NET formatting and gitlint
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 

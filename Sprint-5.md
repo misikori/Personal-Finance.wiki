@@ -1,11 +1,6 @@
 # Sprint 5
 📅 October 2 – October 15
 
-## Goals
-- 
-- 
--
-
 ---
 
 ## 📝 Planned
@@ -22,9 +17,9 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Connect frontend with backend APIs and finalize deployment
+- Fix known issues, improve UI, and ensure stable authentication flow
+- Implement RabbitMQ messaging for async workflows (e.g., reports).
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
@@ -60,9 +55,10 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Performed final bug fixes and refinements
+- Integrated frontend with backend services
+- Fixed known bugs with Budget Service
+- Added RabbitMQ Publisher for report generation
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 

@@ -1,11 +1,6 @@
 # Sprint 3
 📅 September 4 – September 17
 
-## Goals
-- 
-- 
--
-
 ---
 
 ## 📝 Planned
@@ -19,9 +14,8 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Implement core Budget domain logic and persistence layer
+- Expose CRUD operations and prepare API endpoints
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
@@ -47,9 +41,10 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Implemented Budget Service with full CRUD functionality and EF Core integration
+- Added gRPC communication setup for inter-service calls
+- Created DTOs, validation, and controller endpoints
+- Budget Service production-ready for integration with other components
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 

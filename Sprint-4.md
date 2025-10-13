@@ -14,7 +14,6 @@
 ### [Milos Obrenovic](https://github.com/misikori)
 
 - Integrate Budget with Currency and Portfolio services
-- Implement RabbitMQ messaging for async workflows (e.g., reports).
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
@@ -43,7 +42,6 @@
 
 - Integrated Currency Service for exchange rate conversions
 - Linked Portfolio Service for investment-based budget analysis
-- Added RabbitMQ Publisher for report generation
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 

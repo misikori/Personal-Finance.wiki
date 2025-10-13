@@ -35,9 +35,9 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Complete recommendations, portfolio summary, and distribution charts using real data.
+- Integrate with other backend services (budget, transactions).
+- End-to-end working system combining MarketGateway backend and React frontend.
 
 ---
 
@@ -73,6 +73,6 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Integrated with other backend services (budget, transactions).
+- End-to-end working system combining MarketGateway backend and React frontend.
+- Conducted final testing, optimizations, and deployment readiness checks.

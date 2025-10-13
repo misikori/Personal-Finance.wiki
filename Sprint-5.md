@@ -11,9 +11,14 @@
 ## 📝 Planned
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
-- 
--
--
+- Implement integration with **RabbitMQ** as message broker  
+- Assist with **Budget Service** publisher implementation  
+- Create a **Report Service** that consumes messages from RabbitMQ  
+- Implement **consumer logic** in Report Service for `TransactionsReportEvent`  
+- Extend **docker-compose** configuration for RabbitMQ and Report Service  
+- Write and improve **README documentation** for new and existing services  
+- Perform **code reviews** and provide feedback on team pull requests  
+
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
@@ -39,9 +44,19 @@
 ## ✅ Done
 ### [Stefan Drljevic](https://github.com/Stefan-Dr)
 
--
--
--
+- **RabbitMQ integrated**
+  - Added service and queues in `docker-compose`
+  - Defined `IntegrationBaseEvent` and `TransactionsReportEvent`
+  - Fixed Currency.API endpoint (`localhost:8002`)  
+
+- **Report Service implemented**
+  - Consumes RabbitMQ messages and generates **PDF reports** using QuestPDF  
+  - Stores reports locally (`./reports` via Docker volume)  
+
+- **Documentation**
+  - Added detailed **README** with setup, payload example, and architecture overview  
+
+- Helped with event publishing and reviewed PRs 
 
 ### [Milos Obrenovic](https://github.com/misikori)
 

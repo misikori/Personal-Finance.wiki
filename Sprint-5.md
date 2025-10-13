@@ -54,7 +54,7 @@
   - Stores reports locally (`./reports` via Docker volume)  
 
 - **Documentation**
-  - Added detailed **README** with setup, payload example, and architecture overview  
+  - Helped a teammate add a detailed **README** with setup, payload example, and architecture overview  
 
 - Helped with event publishing and reviewed PRs 
 
@@ -66,10 +66,9 @@
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
-- Completed integration between Portfolio and Budget services for unified financial tracking
-- Tested and fixed bugs in the frontend after integration
-- Reviewed and provided feedback on frontend pull requests
-- Updated project documentation, including a detailed README.md file
+-
+-
+-
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 

@@ -68,7 +68,7 @@
 
 - Completed integration between Portfolio and Budget services for unified financial tracking
 - Tested and fixed bugs in the frontend after integration
-- Reviewed and provided feedback on frontend pull requests
+- Reviewed and provided feedback on frontend pull request
 - Updated project documentation, including a detailed `README.md` file
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)

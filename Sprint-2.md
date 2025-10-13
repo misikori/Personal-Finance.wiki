@@ -1,9 +1,6 @@
 # Sprint 2
 📅 August 21 – September 3
 
-## Goals
-- Have an implemented **Currency Service** that can be used by other services to test and validate their functionalities once developed 
-
 ---
 
 ## 📝 Planned

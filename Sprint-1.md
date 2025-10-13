@@ -36,9 +36,9 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Set up the Market Gateway service
+- Review and provide input on overall system architecture decisions 
+- Established data fetching and caching pipeline for market instruments.
 
 ---
 
@@ -66,6 +66,6 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Set up the Market Gateway service
+- Established data fetching and caching pipeline for market instruments.
+- Working MarketGateway backend, test endpoints, initial database schema.

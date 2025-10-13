@@ -58,7 +58,7 @@
 - Performed final bug fixes and refinements
 - Integrated frontend with backend services
 - Fixed known bugs with Budget Service
-- Added RabbitMQ Publisher for report generation
+- Added RabbitMQ Publisher for report generation and coordinated with Stefan for deploying
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 

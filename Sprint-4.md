@@ -41,7 +41,7 @@
 ### [Milos Obrenovic](https://github.com/misikori)
 
 - Integrated Currency Service for exchange rate conversions
-- Linked Portfolio Service for investment-based budget analysis
+- Coordinated with Marko on Portfolio Service for investment-based budget analysis
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 

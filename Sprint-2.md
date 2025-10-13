@@ -26,9 +26,9 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Implement data caching and persistence for quotes, candles, and metadata.
+- Create unified API responses for portfolio service consumption
+- Validate connection stability and performance of live market data
 
 ---
 
@@ -54,6 +54,6 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Validated connection stability and performance of live market data.
+- Integrated logging and error handling for all vendor calls.
+- Added data normalization layer (DTO → Entity → Domain).

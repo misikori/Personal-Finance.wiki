@@ -31,9 +31,9 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Build routing system (public/private routes with role guards).
+- Test protected route access and basic UI states for authenticated users.
+- Frontend core architecture with working login and navigation.
 
 ---
 
@@ -59,6 +59,6 @@
 
 ### [Lazar Kracunovic](https://github.com/kracunovic92)
 
--
--
--
+- Built routing system (public/private routes with role guards).
+- Tested protected route access and basic UI states for authenticated users.
+- Frontend core architecture with working login and navigation.

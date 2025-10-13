@@ -23,9 +23,8 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Define project scope, architecture, and service boundaries
+- Set up local development environment and tools
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
@@ -53,9 +52,8 @@
 
 ### [Milos Obrenovic](https://github.com/misikori)
 
--
--
--
+- Established initial folder structure and base project setup
+- Finalized system architecture using microservice-based design
 
 ### [Marko Radosavljevic](https://github.com/Markic01)
 
